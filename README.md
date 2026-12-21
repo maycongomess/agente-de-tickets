@@ -46,6 +46,11 @@ As decisões que guiaram o projeto:
 
 Claude Code (skill e execução sem ninguém no terminal) · MCP do sistema interno (OAuth) · Git · Python com Textual (o painel)
 
+## Resultado
+
+- **31 tickets resolvidos** com o agente entre outubro e dezembro de 2026, entre correções, telas novas e dúvidas. Os tickets de teste não entram na conta.
+- **Metade em cerca de um dia**, contando do pedido até a resposta. **11 saíram no mesmo dia.**
+
 ## Como foi feito
 
 Desenhei o fluxo, as regras e os limites do agente e construí com o Claude Code. Está em uso na rotina de um time de desenvolvimento.
